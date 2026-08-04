@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/Build/(.*)\\.br",
+      "source": "/Build/(.*\\.br)",
       "headers": [
         {
           "key": "Content-Encoding",
@@ -10,11 +10,15 @@
         {
           "key": "Content-Type",
           "value": "application/octet-stream"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },
     {
-      "source": "/Build/(.*)\\.wasm",
+      "source": "/Build/(.*\\.wasm)",
       "headers": [
         {
           "key": "Content-Type",
